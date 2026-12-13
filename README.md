@@ -1,5 +1,7 @@
 # RandomDB
 
+<img src="assets/randomdb-logo.webp" alt="RandomDB logo" width="240">
+
 **Beyond Predictable Storage.**
 
 **An AI Agents-First database exploring randomized storage, distributed reconstruction and next-generation data privacy.**
